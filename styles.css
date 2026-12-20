@@ -954,3 +954,8 @@ footer {
   .cv-entry { grid-template-columns: 1fr; gap: 0.2rem; }
   .cv-year { font-size: 0.75rem; }
 }
+
+/* Let long status badges wrap on phones */
+@media (max-width: 600px) {
+  .journal-badge { white-space: normal; }
+}
